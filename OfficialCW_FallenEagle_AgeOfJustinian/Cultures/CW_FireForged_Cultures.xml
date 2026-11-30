@@ -471,5 +471,18 @@
 		<Culture name="evenk" faction="Hun"></Culture>
     </Heritage>
 	<Heritage name="heritage_gaulish" faction="Rome GALLO"></Heritage>
+	<Heritage name="heritage_ainuic" faction="Default"></Heritage>
+	<Heritage name="heritage_austronesian" faction="Default"></Heritage>
+	<Heritage name="heritage_buyeo" faction="Default"></Heritage>
+	<Heritage name="heritage_egyptian" faction="Default"></Heritage>
+	<Heritage name="heritage_hmongic" faction="Default"></Heritage>
+	<Heritage name="heritage_israelite" faction="Default"></Heritage>
+	<Heritage name="heritage_japonic" faction="Default"></Heritage>
+	<Heritage name="heritage_korean" faction="Default"></Heritage>
+	<Heritage name="heritage_mon_khmer" faction="Default"></Heritage>
+	<Heritage name="heritage_nivkh" faction="Default"></Heritage>
+	<Heritage name="heritage_tai" faction="Default"></Heritage>
+	<Heritage name="heritage_tungusic" faction="Default"></Heritage>
+	<Heritage name="heritage_viet" faction="Default"></Heritage>
         
 </Cultures>
