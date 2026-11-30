@@ -37,9 +37,15 @@
         <Culture name="venedo_roman" faction="Rome WRE"></Culture>	
   	    <Culture name="aesto_roman" faction="Rome WRE"></Culture>
         <Culture name="fenno_roman" faction="Rome WRE"></Culture>		
+		<Culture name="rhaetian" faction="Rome RHAETIO"></Culture>
+		<Culture name="etruscan" faction="Rome WRE"></Culture>
+		<Culture name="nuragic" faction="Rome WRE"></Culture>
 	</Heritage>
+    <Heritage name="heritage_afro_latin" faction="Rome AFRO"></Heritage>
+    <Heritage name="heritage_british_latin" faction="Rome BRITANO"></Heritage>
+    <Heritage name="heritage_occitan" faction="Rome GALLO"></Heritage>
+    <Heritage name="heritage_gallo_rhaetian_latin" faction="Rome RHAETIO"></Heritage>
     <Heritage name="heritage_hellenistic" faction="Rome EST">
-	    <Culture name="hellenic" faction="Rome EST"></Culture>
 		<Culture name="greek" faction="Rome EST"></Culture>
 		<Culture name="aegyptian" faction="Rome AEGYPTIAN"></Culture>
 		<Culture name="cappadocian" faction="Rome CAPPADOCIA"></Culture>
@@ -55,11 +61,6 @@
 		<Culture name="erano_roman" faction="Rome PONTIC"></Culture>
 		<Culture name="indo_roman" faction="Rome PONTIC"></Culture>
     </Heritage>
-    <Heritage name="heritage_italic" faction="Rome WRE">
-		<Culture name="rhaetian" faction="Rome RHAETIO"></Culture>
-		<Culture name="etruscan" faction="Rome WRE"></Culture>
-		<Culture name="nuragic" faction="Rome WRE"></Culture>
-    </Heritage>
     <Heritage name="heritage_iberian" faction="Rome WRE">
 		<Culture name="castran" faction="Caledonians"></Culture>
 		<Culture name="asturian" faction="Caledonians"></Culture>
@@ -69,12 +70,10 @@
         <Culture name="basque" faction="Rome WRE"></Culture>
         <Culture name="aragonese" faction="Rome WRE"></Culture>
     </Heritage>
-    <Heritage name="heritage_balkanic" faction="Rome EST">
+    <Heritage name="heritage_albanian" faction="Rome EST">
 		<Culture name="dacian" faction="Rome EST"></Culture>
-		<Culture name="Arbron" faction="Rome EST"></Culture>
         <Culture name="illyrian" faction="Rome EST"></Culture>
-        <Culture name="Dardanian" faction="Rome EST"></Culture>	
-        <Culture name="pannonian" faction="Rome EST"></Culture>		
+        <Culture name="pannonian_latin" faction="Rome EST"></Culture>		
     </Heritage>
     <Heritage name="heritage_daco_thracian" faction="Rome EST">
 		<Culture name="thracian" faction="Rome EST"></Culture>
@@ -119,7 +118,7 @@
 		<Culture name="herulian" faction="Goth"></Culture>
         <Culture name="scirian" faction="Goth"></Culture>
 		<Culture name="rugian" faction="Goth"></Culture>
-		<Culture name="vrinian" faction="Goth"></Culture>
+		<Culture name="varinian" faction="Goth"></Culture>
         <Culture name="bastarnian" faction="Goth"></Culture>
 		<Culture name="burgundian" faction="Burgonde"></Culture>
         <Culture name="przeworsk" faction="Burgonde"></Culture>
@@ -129,14 +128,13 @@
 	</Heritage>
     <Heritage name="heritage_central_germanic" faction="Franks">
         <Culture name="frankish" faction="Franks"></Culture>
-        <Culture name="langobardi" faction="Langobards"></Culture>
+        <Culture name="langobard" faction="Langobards"></Culture>
 		<Culture name="thuringian" faction="Franks"></Culture>
         <Culture name="western_suebi" faction="Suebians"></Culture>
 		<Culture name="marcomannic" faction="Franks"></Culture>
-        <Culture name="alemanni" faction="Alamans"></Culture>
 		<Culture name="alamannic" faction="Alamans"></Culture>
         <Culture name="suebi" faction="Suebians"></Culture>
-		<Culture name="suabian" faction="Suebians"></Culture>
+		<Culture name="swabian" faction="Suebians"></Culture>
 	</Heritage>
     <Heritage name="heritage_frankish" faction="Franks">
         <Culture name="franconian" faction="Franks"></Culture>
@@ -151,7 +149,7 @@
 		<Culture name="afghan" faction="Sassanids"></Culture>
         <Culture name="saka" faction="Sassanids"></Culture>
 		<Culture name="sogdian" faction="Sassanids"></Culture>
-		<Culture name="kwarezmian" faction="Sassanids"></Culture>
+		<Culture name="khwarezmian" faction="Sassanids"></Culture>
         <Culture name="tocharian" faction="Sassanids"></Culture>
 		<Culture name="median" faction="Sassanids"></Culture>
 		<Culture name="parthian" faction="Sassanids"></Culture>
@@ -173,11 +171,10 @@
     <Heritage name="heritage_sarmatian" faction="Alans">
 		<Culture name="alan" faction="Alans"></Culture>
 		<Culture name="thyssagataen" faction="Alans"></Culture>
-		<Culture name="ciscaucassian" faction="Alans"></Culture>
+		<Culture name="ciscaucasian" faction="Alans"></Culture>
         <Culture name="roxolan" faction="Alans"></Culture>
 		<Culture name="yazige" faction="Alans"></Culture>
 		<Culture name="taifal" faction="Alans"></Culture>
-		<Culture name="taifalian" faction="Alans"></Culture>
         <Culture name="kangju" faction="Alans"></Culture>
 	</Heritage>
     <Heritage name="heritage_north_germanic" faction="Geats">
@@ -186,12 +183,11 @@
 		<Culture name="swedish" faction="Geats"></Culture>
 		<Culture name="norwegian" faction="Geats"></Culture>
         <Culture name="danish" faction="Geats"></Culture>
-		<Culture name="gautish" faction="Geats"></Culture>
         <Culture name="gutish" faction="Geats"></Culture>
 	</Heritage>
     <Heritage name="heritage_volga_finnic" faction="Venedians">
 		<Culture name="moksha" faction="Venedians"></Culture>
-		<Culture name="meschera" faction="Venedians"></Culture>
+		<Culture name="meshchera" faction="Venedians"></Culture>
 		<Culture name="merya" faction="Venedians"></Culture>
 		<Culture name="muroma" faction="Venedians"></Culture>
 	</Heritage>
@@ -210,12 +206,11 @@
 	</Heritage>
 	<Heritage name="heritage_celtic" faction="Caledonians">
 		<Culture name="noric" faction="Caledonians"></Culture>
-		<Culture name="galatian" faction="Caledonians"></Culture>
+		<Culture name="galatian" faction="Rome GALATIAN"></Culture>
+		<Culture name="gaul" faction="Caledonians"></Culture>
 	</Heritage>
     <Heritage name="heritage_brythonic" faction="Caledonians">
 		<Culture name="briton" faction="Caledonians"></Culture>
-	</Heritage>
-	<Heritage name="heritage_pictish" faction="Picts">
         <Culture name="pictish" faction="Picts"></Culture>
 	</Heritage>
     <Heritage name="heritage_berber" faction="Garamantians">
@@ -223,7 +218,7 @@
         <Culture name="baranis" faction="Garamantians"></Culture>
         <Culture name="masmuda" faction="Garamantians"></Culture>
         <Culture name="sanhaja" faction="Garamantians"></Culture>
-        <Culture name="tora" faction="Garamantianss"></Culture>
+        <Culture name="tora" faction="Garamantians"></Culture>
         <Culture name="tuareg" faction="Garamantians"></Culture>
         <Culture name="garamantian" faction="Garamantians"></Culture>
         <Culture name="gaetulian" faction="Garamantians"></Culture>
@@ -231,7 +226,6 @@
 		<Culture name="autoleles" faction="Garamantians"></Culture>
         <Culture name="pharusian" faction="Garamantians"></Culture>
 		<Culture name="maurian" faction="Garamantians"></Culture>
-		<Culture name="berber" faction="Garamantians"></Culture>
 	</Heritage>
     <Heritage name="heritage_central_african" faction="Aksum">
 		<Culture name="kanuri" faction="Aksum"></Culture>
@@ -240,8 +234,6 @@
         <Culture name="nupe" faction="Aksum"></Culture>
         <Culture name="zaghawa" faction="Aksum"></Culture>
         <Culture name="toubou" faction="Aksum"></Culture>
-	</Heritage>
-	<Heritage name="heritage_north_african" faction="Aksum">
 	</Heritage>
 	<Heritage name="heritage_bantu" faction="Aksum">
 	     <Culture name="east_bantu" faction="Aksum"></Culture>
@@ -277,6 +269,7 @@
 		<Culture name="levantine" faction="Saracenians"></Culture>
         <Culture name="phoenician" faction="Saracenians"></Culture>
         <Culture name="punic" faction="Garamantians"></Culture>
+		<Culture name="soissons" faction="Franks"></Culture>
 	</Heritage>
     <Heritage name="heritage_yoruba" faction="Aksum">
 		<Culture name="yoruba" faction="Aksum"></Culture>
@@ -295,7 +288,6 @@
         <Culture name="nubian" faction="Aksum"></Culture>
         <Culture name="welayta" faction="Aksum"></Culture>
         <Culture name="daju" faction="Aksum"></Culture>
-        <Culture name="axumite" faction="Aksum"></Culture>
 		<Culture name="noba" faction="Aksum"></Culture>
 		<Culture name="nuba" faction="Aksum"></Culture>
         <Culture name="meroitic" faction="Aksum"></Culture>
@@ -308,15 +300,13 @@
         <Culture name="nabatean" faction="Lakhmids"></Culture>
         <Culture name="bedouin" faction="Lakhmids"></Culture>
 	</Heritage>
-    <Heritage name="heritage_semitic" faction="Saracenians">
+    <Heritage name="heritage_syriac" faction="Saracenians">
 		<Culture name="aramean" faction="Saracenians"></Culture>
         <Culture name="assyrian" faction="Sassanids"></Culture>
-		<Culture name="jewish" faction="Sassanids"></Culture>
 	</Heritage>
 	<Heritage name="heritage_south_semitic" faction="Saracenians">
 		<Culture name="south_arabian" faction="Aksum"></Culture>
         <Culture name="himyarite" faction="Himyar"></Culture>
-		<Culture name="ethiopian" faction="Aksum"></Culture>
 	</Heritage> 
     <Heritage name="heritage_baltic" faction="Venedians">
 		<Culture name="latgalian" faction="Venedians"></Culture>
@@ -350,7 +340,6 @@
         <Culture name="volhynian" faction="Anteans"></Culture>
         <Culture name="russian" faction="Anteans"></Culture>
         <Culture name="antean" faction="Anteans"></Culture>
-		<Culture name="merya" faction="Anteans"></Culture>
 	</Heritage>
     <Heritage name="heritage_west_slavic" faction="Anteans">
 		<Culture name="pommeranian" faction="Anteans"></Culture>
@@ -364,27 +353,26 @@
         <Culture name="lutici" faction="Anteans"></Culture>
         <Culture name="slovien" faction="Anteans"></Culture>
         <Culture name="carantanian" faction="Anteans"></Culture>
-        <Culture name="Venedian" faction="Anteans"></Culture>
         <Culture name="wendish" faction="Anteans"></Culture>
 		<Culture name="slavic" faction="Anteans"></Culture>
 	</Heritage>
-    <Heritage name="heritage_south_slavic" faction="Sclavenian">
-		<Culture name="croatian" faction="Sclavenian"></Culture>
-        <Culture name="belocroat" faction="Sclavenian"></Culture>
-        <Culture name="serbian" faction="Sclavenian"></Culture>
-        <Culture name="beloserb" faction="Sclavenian"></Culture>
-        <Culture name="sclavenian" faction="Sclavenian"></Culture>
+    <Heritage name="heritage_south_slavic" faction="Anteans">
+		<Culture name="croatian" faction="Anteans"></Culture>
+        <Culture name="belocroat" faction="Anteans"></Culture>
+        <Culture name="serbian" faction="Anteans"></Culture>
+        <Culture name="beloserb" faction="Anteans"></Culture>
+        <Culture name="sclavenian" faction="Anteans"></Culture>
 	</Heritage>
-    <Heritage name="heritage_vlach" faction="Sclavenian">
-		<Culture name="vlach" faction="Sclavenian"></Culture>																												 
+    <Heritage name="heritage_vlach" faction="Rome ILLYRO">
+		<Culture name="vlach" faction="Rome ILLYRO"></Culture>																												 
 	</Heritage>
-    <Heritage name="heritage_ugro_permian" faction="Sclavenian">
-		<Culture name="mari" faction="Sclavenian"></Culture>
-        <Culture name="ugrian" faction="Sclavenian"></Culture>
-        <Culture name="khanty" faction="Sclavenian"></Culture>
-        <Culture name="komi" faction="Sclavenian"></Culture>
-        <Culture name="udmurt" faction="Sclavenian"></Culture>
-        <Culture name="samoyed" faction="Sclavenian"></Culture>
+    <Heritage name="heritage_ugro_permian" faction="Venedians">
+		<Culture name="mari" faction="Venedians"></Culture>
+        <Culture name="ugrian" faction="Venedians"></Culture>
+        <Culture name="khanty" faction="Venedians"></Culture>
+        <Culture name="komi" faction="Venedians"></Culture>
+        <Culture name="udmurt" faction="Venedians"></Culture>
+        <Culture name="samoyed" faction="Venedians"></Culture>
 	</Heritage>
     <Heritage name="heritage_caucasian" faction="Armenia">
 		<Culture name="kartvelian" faction="Armenia"></Culture>
@@ -439,13 +427,11 @@
         <Culture name="sinhala" faction="Hun"></Culture>
         <Culture name="jat" faction="Hun"></Culture>
         <Culture name="nuristani" faction="Hun"></Culture>
-        <Culture name="Burushaski" faction="Hun"></Culture>
+        <Culture name="burusho" faction="Hun"></Culture>
         <Culture name="vedda" faction="Hun"></Culture> 
-        <Culture name="Saindhava" faction="Hun"></Culture>	
         <Culture name="gurjara" faction="Hun"></Culture> 
         <Culture name="med" faction="Hun"></Culture>	
         <Culture name="meitei" faction="Hun"></Culture>
-        <Culture name="kshudraka" faction="Hun"></Culture> 		
     </Heritage>
 	<Heritage name="heritage_kherwal" faction="Hun">
 		<Culture name="munda" faction="Hun"></Culture>   
@@ -462,18 +448,14 @@
     <Heritage name="heritage_elamite" faction="Sassanids">
 		<Culture name="elamite" faction="Sassanids"></Culture>
     </Heritage>
-    <Heritage name="Easter Egg" faction="Franks">
-		<Culture name="soissons" faction="Franks"></Culture>
-    </Heritage>
-    <Heritage name="heritage_celtiberian" faction="Caledonians">
-	    <Culture name="celtiberian" faction="Caledonians"></Culture>
-    </Heritage>
+    <Heritage name="heritage_celtiberian" faction="Caledonians"></Heritage>
     <Heritage name="heritage_tibetan" faction="Hun">
 		<Culture name="zo" faction="Hun"></Culture>
 		<Culture name="kachari" faction="Hun"></Culture>
 		<Culture name="newari" faction="Hun"></Culture>
 		<Culture name="pyu" faction="Hun"></Culture>
     </Heritage>
+    <Heritage name="heritage_burman" faction="Hun"></Heritage>
     <Heritage name="heritage_qiangic" faction="Hun">
 		<Culture name="di" faction="Hun"></Culture>
 		<Culture name="tangut" faction="Hun"></Culture>
@@ -483,15 +465,11 @@
 		<Culture name="yeniseian" faction="Hun"></Culture>
         <Culture name="xiongnu" faction="Hun"></Culture>
     </Heritage>
-    <Heritage name="Serindian" faction="Hun">
-    </Heritage>
 	<Heritage name="heritage_chinese" faction="Hun">
     </Heritage>
 	<Heritage name="heritage_siberian" faction="Hun">
-		<Culture name="Evenk" faction="Hun"></Culture>
+		<Culture name="evenk" faction="Hun"></Culture>
     </Heritage>
-	<Heritage name="heritage_gaulish" faction="Hun">
-		<Culture name="gaul" faction="Hun"></Culture>
-    </Heritage>
+	<Heritage name="heritage_gaulish" faction="Rome GALLO"></Heritage>
         
 </Cultures>
