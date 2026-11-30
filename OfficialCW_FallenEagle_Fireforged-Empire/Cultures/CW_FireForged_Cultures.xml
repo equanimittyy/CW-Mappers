@@ -12,7 +12,7 @@
 		<Culture name="thracio_roman" faction="Rome THRACIO"></Culture>
         <Culture name="dacio_roman" faction="Rome THRACIO"></Culture>
 		<Culture name="hispano_roman" faction="Rome HISPANO"></Culture>
-	    <Culture name="hiberno_roman" faction="Rome HISPANO"></Culture>
+	    <Culture name="hiberno_roman" faction="Rome BRITANO"></Culture>
         <Culture name="caledo_roman" faction="Rome WRE"></Culture>
 		<Culture name="rhaetio_roman" faction="Rome RHAETIO"></Culture>
 		<Culture name="sicilian" faction="Rome WRE"></Culture>
